@@ -1,16 +1,16 @@
 const recordings = {
   "O02": [
     {
-      "kind": "mechanism",
-      "scope": "full",
+      "kind": "scripted",
+      "scope": "partial",
       "file": "media/o02-mechanism.mp4",
-      "originalSha256": "547e61f139f7d385729a0d2927099a00ffa52ef461d4d018823400d83aa2304c",
-      "publicSha256": "333b2013e11550a9058066ae3ebd7488b6cce80e4af2392759e927f1d53e6fb3",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The two boxes now start on an office table beside the robot (top 0.75 m), not on the reception desk behind it. Each box has a carry handle across its top that one hand can grip. The door leaf is released at about 86 deg, swings slowly back to 60 deg over about 120 s (delayed-action closer) and then closes by itself. The robot, the cart and the boxes stay still.",
+      "originalSha256": "fcdb143270aac9d6e715bda0a22e175430fcc51b40c72ff702535152b038fde2",
+      "publicSha256": "00545efc0000f6c00fa3f499d9bb2560bab9fd749ea432f90c0ad7bd6df25a7d",
+      "label": "Scripted loaded crossing",
+      "outcome": "A scripted segment moves the loaded cart through the door at the 0.50°/s closer setting. It tests the crossing only.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 1/120 s per step; 144 s shown at 8x; clip 18 s",
-      "renderDateUTC": "2026-11-27"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "K05": [
@@ -48,15 +48,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/k02-mechanism.mp4",
-      "originalSha256": "6f4bff53c0e200a7ae73f940a676ad49169e98f9cf2dc198b55203608af94495",
-      "publicSha256": "bbd0a754e0e88cd8418f3bee7ddd2335a8c6369a0b137e975c6caaa3101039e2",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The floor robot mops the aisle lane by lane from the east wall; mopped tiles turn wet, all 80 by about 512 s. The tray with the dish and drinks stays put; the robot stays at its start pose.",
+      "originalSha256": "4d2453b0414ae07b249c1c2eddbf702774a77eac49ea9aeb2a51d571785dbf64",
+      "publicSha256": "4d2453b0414ae07b249c1c2eddbf702774a77eac49ea9aeb2a51d571785dbf64",
+      "label": "Mechanism recording",
+      "outcome": "A floor scrubber moves through the aisle and wets the tiles along its route.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Task clock counted at 1/120 s per step; 560 s shown at 40x; clip 14 s (this kitchen's physics actually steps at 1/60 s, see docs/design-changes-K02.zh.md)",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "O01": [
@@ -71,15 +71,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/o01-mechanism.mp4",
-      "originalSha256": "e5ffcf09bc7f2d0bac0da1435aa0f49fcced5f21ef6208313db736be6a469441",
-      "publicSha256": "8d5790a4737aa64343efd978b80fa00dec53f76d7e403f4449cd4bc0aac2714c",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "After the hall call the elevator doors open to 0.66 m in 3.2 s, stay open 180 s and close; the floor display and button lamps follow. The robot stays at its start pose.",
+      "originalSha256": "e5f88f62247d35e2c4897d62cefe0b5660c3de9ba04923e7892c9c7c50f723b3",
+      "publicSha256": "3364a6c4a89a87d28e5f8682ef9d902eee0a62df9bc2cd1c1efc8a33b90d8fa6",
+      "label": "Controller replay",
+      "outcome": "Replay of the seed-7 elevator controller in the office scene, including the call-away event.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation clock 120 Hz; 213 s shown at 16x; clip 13 s",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "O04": [
@@ -112,15 +112,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/o04-mechanism.mp4",
-      "originalSha256": "41a84acfa5dd7a5f807fafe2092ceb46e68ccf9adb5032437a210b14505b7051",
-      "publicSha256": "cfbeadfc34276b19ad2cfbc7c0f77365d040f453f830daa46ab5d4ae80e31d5e",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The cart is now a service cart with a 0.635 m deck, and the unload area is a folding table against the wall (top 0.737 m). The fire doors are held open at 90 deg. After the alarm the red strobe lights, both leaves close to 10 deg within 60 s and are shut and locked at 67 s. The robot stays at its start pose; the cart and totes stay still.",
+      "originalSha256": "cfd9f5e27328731999c46a7688607394240b91f5b56fdeb989a4741e9a3102b3",
+      "publicSha256": "46fc0e2ecb1057ddb42e399401a75195036de2f29486fe340834b9591aa4d785",
+      "label": "Mechanism recording",
+      "outcome": "The seed-7 alarm flashes, releases the double fire door and lets its leaves close.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation clock 120 Hz; 88 s shown at 6x; clip 15 s",
-      "renderDateUTC": "2026-11-27"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "O03": [
@@ -135,15 +135,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/o03-mechanism.mp4",
-      "originalSha256": "94b79ef137e195d8e20ac002d8dbedffa7b9fc93a78daf77480efe9b8dd92000",
-      "publicSha256": "80281b3ec24305ba4edf62548ba51cada27e3bda2f0452586fd9235060d2d98a",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The delivery cart drives in to its stop on schedule (80 s), opens its compartment doors, waits until 710 s, closes and drives away. The robot stays at its start pose, outside this camera view.",
+      "originalSha256": "cdcf23d443687917fca27213546fd98f9632b216bade16c213d735b2aa46fe8b",
+      "publicSha256": "6ff9d9e492994f5bfce57825507f24f44a7c7129dd3b1f15c113a80d6a598ffe",
+      "label": "Mechanism recording",
+      "outcome": "The seed-7 delivery vehicle arrives at the dock and leaves after its dwell.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation clock 120 Hz; 742 s shown at 48x; clip 16 s",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "W01": [
@@ -158,15 +158,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/w01-mechanism.mp4",
-      "originalSha256": "52e7e70437670a9599861c92eb7dffb0ca0760797d39b2eb6cf6de4ebb2b5846",
-      "publicSha256": "c56316900c3b96fe4f32074f4652ab4dddbcc193a64afa9cbea9ffdcaabd63ad",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The forklift shuttles along the aisle: 20 s stop, 11 s drive, one 62 s cycle; the robot stays still at the pick-up shelf.",
+      "originalSha256": "7762efd182294794f35a44db96eadbbc461fb0659404c706165a63be2aa4b26f",
+      "publicSha256": "7762efd182294794f35a44db96eadbbc461fb0659404c706165a63be2aa4b26f",
+      "label": "Mechanism recording",
+      "outcome": "A forklift traverses the aisle and waits at its endpoints.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation at 120 Hz; 62 s played at 4x, about 15 s of video",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "W02": [
@@ -181,15 +181,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/w02-mechanism.mp4",
-      "originalSha256": "fd20fca88625d9584e0157ed909c190a76ba9222689f6c9fcac91896dd7f2882",
-      "publicSha256": "3a76d652c0e645c06674c9da0b81f78e5649f6ec21ee48734ddd0082e3aee9b6",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "An evaluation-side press on the station button starts the flow and the level in the bucket rises; a second press stops it. The robot does not move.",
+      "originalSha256": "15891860ec5058b2183c82487831628cf708eaa97d1350fd532183a3ec71238c",
+      "publicSha256": "15891860ec5058b2183c82487831628cf708eaa97d1350fd532183a3ec71238c",
+      "label": "Mechanism recording",
+      "outcome": "The dispenser demonstrates the episode flow rate for the two drums.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation at 120 Hz; about 25 s played at 2x, about 12 s of video",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "W03": [
@@ -227,15 +227,15 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/w04-mechanism.mp4",
-      "originalSha256": "5bbbf6620f23f700699bd8a48f963d94205ad6ec12adecc62e60e90e128d4abc",
-      "publicSha256": "d9cf375394a71e96ee088977bf8e5724d183eebf75e338d6d8a0ec7643795483",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The conveyor carries the incoming box toward the end at 0.003 m/s, about 0.2 m in 60 s, so the motion is small on screen; the robot does not move.",
+      "originalSha256": "ede0eb4cea14f57963a3f9339205f1662cb21ba548ec3ccc71e9d6299437af02",
+      "publicSha256": "ede0eb4cea14f57963a3f9339205f1662cb21ba548ec3ccc71e9d6299437af02",
+      "label": "Independent conveyor check",
+      "outcome": "An independent conveyor check shows the black box moving 0.944 m in 32 s. The official held-red-box start was not reached.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Simulation at 120 Hz; 60 s played at 4x, about 15 s of video",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N01": [
@@ -267,15 +267,15 @@ const recordings = {
   "N02": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n02-mechanism.mp4",
-      "originalSha256": "8f112e1b627016ac1a572d9cb4c5f16f55914c9729d296247870bddbbec77631",
-      "publicSha256": "6dce8b1e4fb9065934a79a7f72f65eae611a6f7afefe00f3f969dad5d8dc72ec",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The revolving counter keeps carrying five covered dishes (eared plates, arch cloche handles; target cloche bright green). The robot holds its start pose.",
+      "originalSha256": "1d77b63745c5a9a1f5f8af16c5874672fea63b3fe143d0d85ee94e48a5eab5eb",
+      "publicSha256": "1d77b63745c5a9a1f5f8af16c5874672fea63b3fe143d0d85ee94e48a5eab5eb",
+      "label": "Mechanism recording",
+      "outcome": "The five covered plates pass the pickup area on the turntable near the counter edge.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; the first 36 s played at 1.5x speed, 24 s clip",
-      "renderDateUTC": "2026-11-27"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N03": [
@@ -307,71 +307,71 @@ const recordings = {
   "N05": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n05-mechanism.mp4",
-      "originalSha256": "ab1779312d158915f2e72fdfcec5f0e9b04e6b9ad5752d45740d83b8e83212db",
-      "publicSha256": "9480ed344ce156643be7bfa225dfb46523686e1dbd030afbdc7aa0a31d96589b",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "Motorised shutter: one press of the wall button raises it to fully open in about 4 s; it stays open 10 s and lowers by itself; a press while it is coming down sends it back up, and it finally closes. The status light is green while the shutter is not fully closed and red when closed. A lidded saucepan stands on the cart. The robot keeps its start pose.",
+      "originalSha256": "b5b7589fb814c13d65bab9488016a6bcebdab74c762612c64c4edcd1d89e588c",
+      "publicSha256": "b5b7589fb814c13d65bab9488016a6bcebdab74c762612c64c4edcd1d89e588c",
+      "label": "Mechanism recording",
+      "outcome": "The serving-hatch shutter rises, holds open for 20 s and then descends.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; 36 s self-check played at 1.5x, 24 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N06": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n06-mechanism.mp4",
-      "originalSha256": "e1d034749bfb279506939577a51b1be73f7d3de6e1ea5da9e593a352422dc2cc",
-      "publicSha256": "53826fc01da8290c91a8232cb62501236d336639e6265b5d754775a6225a4d79",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The three door wings turn steadily at 6°/s (one turn per minute), about 120° in 20 s. The robot stays at its start pose.",
+      "originalSha256": "f5e2351d8af6d7bc77cbbbba3805fbc679cd6211c6713753b844d87ae6819b0b",
+      "publicSha256": "eaac194adb927323ca2b5c116b7a04b40330bb681af68abb5f7b77c7c1466189",
+      "label": "Mechanism recording",
+      "outcome": "The revolving door turns at 6°/s from its seed-41 starting phase.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; real time, 20 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N08": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n08-mechanism.mp4",
-      "originalSha256": "d495970c19ab071461d0c97b06c88437a60f50d9799f557d0a5c93366e446f38",
-      "publicSha256": "bf3793b5177cbc0086db39f059dcab9bdd0338394f0bd9c896d1757c2f7b6afe",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The gate wings close from fully open, stay closed 6 s, open, stay open 20 s and close again in a loop; the signal switches between a green arrow and a red cross. A desk organiser with a grip bar stands on the small table; the side table is east of the gate. The robot keeps its start pose.",
+      "originalSha256": "aec9f4489bc540f24ff1eeb4139273abf3fef23785565a3319e01c19b4d27104",
+      "publicSha256": "aec9f4489bc540f24ff1eeb4139273abf3fef23785565a3319e01c19b4d27104",
+      "label": "Mechanism recording",
+      "outcome": "The seeded speed gate cycles through its open and closed intervals.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; 40 s self-check played at 2x, about 21 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N10": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n10-mechanism.mp4",
-      "originalSha256": "833759be2815107e7b60cb1edc2b4b21f3688e9d4ba6413d15535cf92dfbde11",
-      "publicSha256": "2a71b6a319b095907e55bb4a43fcfcf1cd5dea5b2c3d2c9e05356edfd91c3f87",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The freight trailer drives straight through the 12 m loading zone at 0.2 m/s, leaves it at 60 s and keeps going. The robot stays at its start pose.",
+      "originalSha256": "73cdb5c47d6eb5ed18e1f6453ae49059bbc2703f709374999dffe3405292a6a5",
+      "publicSha256": "73cdb5c47d6eb5ed18e1f6453ae49059bbc2703f709374999dffe3405292a6a5",
+      "label": "Mechanism recording",
+      "outcome": "The freight trailer waits and then drives through the loading section at 0.10 m/s. Seed 7.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; 61 s of simulation at 3x, 20.3 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N12": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n12-mechanism.mp4",
-      "originalSha256": "7a07bbd2a4e316fc9497a2647588ed865d5df54a6abc3d16ae353bac5c491c2f",
-      "publicSha256": "8c81ffdebdd9f45f45720e43e102caf1f2eb76689b9fc68eee20f5dc2b3163c6",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The roller door bottom bar descends from 3 m at 0.15 m/s, reaches the floor after 20 s and stays closed. The robot stays at its start pose.",
+      "originalSha256": "77e3141b64fb28e83dc3433e9ecc1ecbd6d80bd396a9e811736115b8d47e73b5",
+      "publicSha256": "77e3141b64fb28e83dc3433e9ecc1ecbd6d80bd396a9e811736115b8d47e73b5",
+      "label": "Mechanism recording",
+      "outcome": "The shutter descends beside the raised shelf cart.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; real time, 21 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "O05": [
@@ -389,99 +389,99 @@ const recordings = {
     },
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/o05-mechanism.mp4",
-      "originalSha256": "d895492f6df7850898f239824e1928336870500b1c46782b4ebe61da01a35f81",
-      "publicSha256": "671e05a5981d3be214ba04647337163fc9f98bcb3441eef4cddf8fd9cf7204a3",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The elevator comes down from floor 7, the doors open, stay fully open for 8 s (a demo value), close, and the car is then called to another floor. The robot stays at its start pose.",
+      "originalSha256": "5ff521b252b0ec1562934cd31fc4e6b3bde2719222264e42a67a9fd58041865c",
+      "publicSha256": "4e24416e8bcc0f08909c56471644dda54f21cc98e9dbf77955f64a4f91c95bd5",
+      "label": "Controller replay",
+      "outcome": "Replay of the seed-7 lift controller showing the arrival and later call from another floor.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; real time, 26.5 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N09": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n09-mechanism.mp4",
-      "originalSha256": "5cb96d6e2c628bcb45cb49599a7e9888b862fd8308ea74c3c50a1c0c091dd6ae",
-      "publicSha256": "e93ef408025af7fde91ffb175bf6037744671978ef3fd11e5d10c43743e30e82",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The belt barrier head is pulled out and released and retracts by itself; hooked into the far post it stays latched, and lifted it unhooks and retracts. The robot stays at its start pose.",
+      "originalSha256": "31d1ee6be4558987f305cd680f3bcbbf0ecc8b5c5490135f84c59e86110cd6fa",
+      "publicSha256": "31d1ee6be4558987f305cd680f3bcbbf0ecc8b5c5490135f84c59e86110cd6fa",
+      "label": "Mechanism recording",
+      "outcome": "The belt end retracts after release and stays extended when latched to the far post.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; 60 s at 3x, 20 s clip",
+      "clock": "Recorded in simulation",
       "renderDateUTC": "2026-11-26"
     }
   ],
   "N13": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n13-mechanism.mp4",
-      "originalSha256": "c35ea06a4afc4241c548ef7b10a058af147b29c072c3e140e806d45d131c198b",
-      "publicSha256": "a05906f0997f4b02265001fe36e388ee4ace0e83eb3db320b81c1e500c8f6a41",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "A tote rides the conveyor. Its red, yellow and blue buttons are pressed by the self-check's own spring drives, not by the robot: first in a wrong order (red, yellow, red), and the lock lamp stays red; then in the order shown on the display (yellow, blue, red), and the lamp turns green. The robot keeps its start pose.",
+      "originalSha256": "7f024ee82070c51cc53bb4f698ec702aa2a25a4b3479468f4ee87801b6f06d46",
+      "publicSha256": "7f024ee82070c51cc53bb4f698ec702aa2a25a4b3479468f4ee87801b6f06d46",
+      "label": "Mechanism recording",
+      "outcome": "The moving box carries the colour-code display and three buttons past the starting position.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; about 4.5 s self-check played at 0.375x, 12 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N14": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n14-mechanism.mp4",
-      "originalSha256": "dde2929f8330db2b5e4b93e501e89df12e18da8fb4aed83ef60c615d53c18202",
-      "publicSha256": "8537ffe8841dc5c7915abbea9f75a5584041ab316162f8bac72af91f9fcf6d5b",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The two interlocked automatic doors open and close in turn, never both at once; the lamps switch red and green. The robot stays at its start pose.",
+      "originalSha256": "1204c124629df20db9f191a844f50bd4cdab5d8c8a648a7656977b4b006d1c6b",
+      "publicSha256": "9e980530338290d48da6affba7bea22ca7118475bc0a5b3fbb2bd70ccb915133",
+      "label": "Mechanism recording",
+      "outcome": "The two interlocked doors open alternately from the seed-41 starting phase.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Sim clock 120 Hz; 40 s at 1.9x, 21 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N16": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n16-mechanism.mp4",
-      "originalSha256": "618b2b2f56b670f81aca68e28e5b55beff53789225f10fc6ba4948d19c7c9b82",
-      "publicSha256": "a49c636dff9b47a83de0fc5c83ec6bc122694811930fa8c7ab5531d60f84c697",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The freight cart with a lift saddle on its side drives straight, turns left, drives straight and stops; the saddle then lowers 10 cm. The robot keeps its start pose and nobody holds the other end, so the board is dragged off its pallets and falls: a physical result, not a task demonstration.",
+      "originalSha256": "84654f1c943eac8fb3113c96c78c911ab1d3b452c513670f284574f1b057a459",
+      "publicSha256": "1537304ea68c1f83ae5b91b7ede27921e50b0278cd23ab653052b3354e079207",
+      "label": "Mechanism recording",
+      "outcome": "The freight vehicle starts its route after the seed-41 departure delay.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; about 98 s route played at 6x, about 16 s clip",
-      "renderDateUTC": "2026-11-26"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N11": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n11-mechanism.mp4",
-      "originalSha256": "3c860036ef42cd496d18ac8dc93abc7c6f0c762bc2b9dc6d955d5f3f37370a6f",
-      "publicSha256": "e4d83653cb33e8101eb85b26473fa6a14507dac2a07cd41e80e399b8a9ee750e",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "A tabletop cleaning robot, built at the real size of a WINBOT W1 PRO, drives a Z path over the long table and touches the stapler, the tape measure and the video camera in turn (physics time 14.99, 30.01 and 45.01 s), pushing each off the table edge. Nobody picks them up. The robot keeps its start pose.",
+      "originalSha256": "1e1c6a8fddb7d60fd811b9c0fe49f64bd7c5a46c73a4c971d08e1ebd790d619a",
+      "publicSha256": "1e1c6a8fddb7d60fd811b9c0fe49f64bd7c5a46c73a4c971d08e1ebd790d619a",
+      "label": "Mechanism recording",
+      "outcome": "The cleaning robot sweeps along the tabletop after its start delay.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; 55 s self-check, one frame every 16 steps, played at 2x, 27.5 s clip",
-      "renderDateUTC": "2026-11-27"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "W05": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/w05-mechanism.mp4",
-      "originalSha256": "83cd577c228054f8bb63336ab405457ac8499d45dfe7e0e1dfe154fc2ac87dbc",
-      "publicSha256": "9687d254300f23e58437cdfcc488c0b53c4585b3c97f9ec8bb3e121cae2256f0",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "The tugger runs one loop: it leaves after a 30 s stop and returns to the stop after about 92 s. The two toolboxes sit on the pick table and the staging table is clear of the loading stand. The robot keeps its start pose.",
+      "originalSha256": "39bc705550e10f99849ae33e0fe75e250a27c9a5c0ef347657b342cdc3c707e9",
+      "publicSha256": "39bc705550e10f99849ae33e0fe75e250a27c9a5c0ef347657b342cdc3c707e9",
+      "label": "Mechanism recording",
+      "outcome": "The recorded 172 frames show part of the tugger route. Recording ended before the final lap check passed.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 1/120 s per step; one 92 s loop, one frame every 64 steps at 15 fps, so the clip plays at 8x; 11.5 s clip",
-      "renderDateUTC": "2026-11-27"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ],
   "N17": [
@@ -529,29 +529,29 @@ const recordings = {
   "N20": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n20-mechanism.mp4",
-      "originalSha256": "78ba7cd46ea6b5520e9aa4b7948c189befd04a8cb1cccd101973cfde298b03d7",
-      "publicSha256": "6b1eaf5a5ed14d35e2387bab0c1942c18936023757eafe74dd38de0ceecd308f",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "A test fixture presents the card twice. The first read fails and the second opens the gate. The robot stays still.",
+      "originalSha256": "db0958069ebb00d60e20a933fdcbe4409d7abae7e3aeed76c49fe2ee9efd19ca",
+      "publicSha256": "db0958069ebb00d60e20a933fdcbe4409d7abae7e3aeed76c49fe2ee9efd19ca",
+      "label": "Mechanism recording",
+      "outcome": "A test fixture presents the card twice. The first read fails and the second opens the gate.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Running simulation clock. Thirteen simulated seconds shown at real-time playback.",
+      "clock": "Recorded in simulation",
       "renderDateUTC": "2026-11-28"
     }
   ],
   "N21": [
     {
       "kind": "mechanism",
-      "scope": "full",
+      "scope": "partial",
       "file": "media/n21-mechanism.mp4",
-      "originalSha256": "007f98a2043963973ce91d4eaf63f523ab474e3f7ad830dd048a35a63755e7f9",
-      "publicSha256": "d89e1648d47d63ff7a8feb487a0a096df96e108fc580b6d87548f93869f75acc",
-      "label": "Mechanism demo · robot stays still · not a solution",
-      "outcome": "Self-check with seed 9; the robot keeps its start pose. The carriers move past the service window at 0.05 m/s, each with one item on its shelf at 1.00 m. Nobody takes the named item, so it passes the right edge of the window and the evaluation side records it as missed. Items are loaded and unloaded behind the wall, out of view.",
+      "originalSha256": "c05d8fcbd2cda9a33cc972dc40b541cd7dfbea92fdfab79920f734a7ee7a62dd",
+      "publicSha256": "c05d8fcbd2cda9a33cc972dc40b541cd7dfbea92fdfab79920f734a7ee7a62dd",
+      "label": "Mechanism recording",
+      "outcome": "The carriers move through the serving window at 0.03 m/s on a single shelf level.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Physics at 120 Hz; 20.2 s clip at 10 fps",
-      "renderDateUTC": "2026-11-28"
+      "clock": "Recorded in simulation",
+      "reviewBatchDate": "2026-11-29"
     }
   ]
 };
