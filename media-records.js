@@ -21,7 +21,7 @@ const recordings = {
       "originalSha256": "cff3e11281b77f63da40277f0a30dcab8b52b69f62e26bef4fb2518f8f89b21e",
       "publicSha256": "8ba076970618a7bf111ba01a515689a9aed945fcba921c1365e72a4e46dd2121",
       "label": "Scripted · two-wheel RB-Y1 A · paused clock",
-      "outcome": "Full scripted pass of the current design (run kb-a06b-full-16): push the cart out of the path, take the extinguisher off its rack, return to the marked area before the fire limit. Three views at 4x speed."
+      "outcome": "In this historical scripted run, the two-wheel robot cleared the cart and held the extinguisher at the stove for 3 s. It finished at 234.625 s on its paused task clock, 5.375 s before the current cutoff. Three views at 4x speed."
     },
     {
       "kind": "mechanism",
@@ -32,7 +32,7 @@ const recordings = {
       "label": "Mechanism demo · robot stays still · not a solution",
       "outcome": "The stove fire lights at 5 s and grows to full size over the next 60 s. The extinguisher on the wall and the cart in the aisle stay put; the robot stays at its start pose.",
       "robotModel": "RB-Y1 M v1.3",
-      "clock": "Task clock counted at 1/120 s per step; 71 s shown at 4x; clip 18 s (this kitchen's physics actually steps at 1/60 s, see docs/design-changes-K05.zh.md)",
+      "clock": "Historical recording at 4x speed. The task clock counted 1/120 s per step while physics advanced 1/60 s per step. The current scene advances 1/120 s per physics step.",
       "renderDateUTC": "2026-11-26"
     }
   ],
