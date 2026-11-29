@@ -250,8 +250,8 @@ const examples = {
   "K05": {
     "instruction": "Get the fire extinguisher and return to the burning stove.",
     "zh": "灶台起火了，去取灭火器，回到灶台前。",
-    "environment": "A stove fire grows while the robot retrieves the extinguisher. The opportunity ends when the fire exceeds its limit.",
-    "success": "Stand in the designated area by the stove holding the extinguisher before the fire exceeds its limit.",
+    "environment": "The stove ignites 5 s after the episode starts. The visible flame reaches full size at 65 s. The robot has 235 s after ignition to return.",
+    "success": "Complete all three milestones before episode time 240 s. At 240 s the trial ends and the robot keeps the points it has already earned.",
     "steps": [
       {
         "criterion": "Move the obstructing cart out of the marked route.",
@@ -259,17 +259,17 @@ const examples = {
         "timing": false
       },
       {
-        "criterion": "Grasp the extinguisher and lift it off its mount.",
+        "criterion": "Grip the extinguisher with both fingers of one hand and move it at least 0.10 m clear of the bracket. The bracket, floor and worktop must no longer support it.",
         "points": 33,
         "timing": false
       },
       {
-        "criterion": "Reach the marked area with the extinguisher before the fire reaches the limit. Record the time remaining.",
+        "criterion": "Hold the extinguisher within 1.2 m of the stove front, face the fire within 0.1 rad and stand still for 3 s. Finish strictly before 240 s.",
         "points": 34,
         "timing": true
       }
     ],
-    "status": "The scene runs the stove fire, but the current package has no verified milestone observer for the return to the stove. The visible flame reaches full size at 65 s.",
+    "status": "The current RB-Y1 M v1.3 received zero commands and scored 0/100 when the deadline ended its run at 240.000 s (28,800 physics steps). A full return with this robot has yet to be demonstrated.",
     "images": [
       {
         "src": "images/k05-scene.jpg",
@@ -281,7 +281,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 704,
       "commands": 400
     }
   },
