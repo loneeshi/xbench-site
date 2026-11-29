@@ -43,7 +43,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1971,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -86,7 +86,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1157,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -129,7 +129,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -167,7 +167,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -205,7 +205,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1767,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -243,7 +243,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1346,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -281,7 +281,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 704,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -319,7 +319,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -367,7 +367,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1340,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -405,7 +405,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1483,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -443,7 +443,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -481,7 +481,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 2345,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -525,7 +525,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -568,7 +568,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -611,7 +611,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -654,7 +654,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -692,7 +692,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -730,7 +730,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -768,7 +768,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -811,7 +811,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 1259,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -858,7 +858,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -896,7 +896,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -939,7 +939,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -977,7 +977,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1020,7 +1020,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1059,7 +1059,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1098,7 +1098,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1137,7 +1137,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1180,7 +1180,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   },
@@ -1218,7 +1218,7 @@ const examples = {
       }
     ],
     "limits": {
-      "simulationSeconds": 600,
+      "simulationSeconds": 1800,
       "commands": 400
     }
   }
