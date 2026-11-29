@@ -61,7 +61,7 @@ function profileView() {
     <div class="intro"><div><p class="eyebrow">${e(id)} &nbsp; / &nbsp; ${e(task.scene)}</p><h1>${e(task.title)}</h1><p class="tags">${e(task.dynamic)} &nbsp;·&nbsp; ${e(task.efficiency)}</p></div>
     <div><h2>Instruction</h2><p class="instruction">${e(p.instruction)}</p></div></div>
     <section><h2>Environment</h2><p>${e(p.environment)}</p><p>${e(robotLine(id))}</p></section>
-    <section><h2>Tests</h2><p>${e(p.success)}</p><p>Episode limits: ${e(p.limits.simulationSeconds)} simulated seconds and ${e(p.limits.commands)} commands.</p><ol class="steps">${p.steps.map(s=>`<li><strong>${s.points} points</strong><span>${s.timing?'<b class="timing">Timing milestone</b> ':''}${e(s.criterion)}</span></li>`).join('')}</ol></section>
+    <section><h2>Tests</h2><p>${e(p.success)}</p><p>Episode limits: ${e(p.limits.simulationSeconds)} simulated seconds per episode. Commands are unlimited. The wall-clock timeout is 4 hours.</p><ol class="steps">${p.steps.map(s=>`<li><strong>${s.points} points</strong><span>${s.timing?'<b class="timing">Timing milestone</b> ':''}${e(s.criterion)}</span></li>`).join('')}</ol></section>
     <section><h2>Status</h2><p>${e(p.status)}</p>${p.pending ? `<p>${e(p.pending)}</p>` : ''}</section><section><h2>Media</h2><div class="gallery">${media}</div></section>`;
 }
 if (byId('profile')) profileView();
