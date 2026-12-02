@@ -28,14 +28,14 @@ function demoStatus(clips, hasImages) {
   return chips;
 }
 function catalogueView() {
-  const filters = ['scene', 'dynamic', 'efficiency'];
+  const filters = ['scene', 'process', 'object'];
   function refresh() {
     const tasks = catalogue.filter(t => filters.every(key => !byId(key).value || t[key] === byId(key).value));
     byId('count').textContent = tasks.length + ' of ' + catalogue.length;
     byId('rows').innerHTML = tasks.map(t => {
       const profile = examples[t.id] ? '<a href="task.html?id='+t.id+'">Open profile</a>' : 'Pending';
       const badge = demoStatus(recordings[t.id] || [], examples[t.id]?.images.length).map(c => '<span class="demo-badge '+c.kind+'">'+c.label+(c.qualifier ? '<small>'+c.qualifier+'</small>' : '')+'</span>').join('');
-      return '<tr>'+[t.id,t.title,t.scene,t.dynamic,t.efficiency].map(v=>'<td>'+escapeText(v)+'</td>').join('')+'<td><div class="profile-actions">'+badge+profile+'</div></td></tr>';
+      return '<tr>'+[t.id,t.title,t.scene,t.process,t.object==='Moving'?'Moving':'Static'].map(v=>'<td>'+escapeText(v)+'</td>').join('')+'<td><div class="profile-actions">'+badge+profile+'</div></td></tr>';
     }).join('') || '<tr><td colspan="6">No tasks match these filters.</td></tr>';
   }
   for (const key of filters) {
@@ -58,10 +58,10 @@ function profileView() {
   const video=clips.map(clip => `<figure><video controls playsinline preload="metadata" src="${e(clip.file)}"></video><figcaption>${e(clip.label)}<small>${e(clip.outcome)}</small>${(clip.kind === 'mechanism' || clip.reviewBatchDate) ? `<small>${e(clip.robotModel)} · ${e(clip.clock)} · ${clip.renderDateUTC ? e(clip.renderDateUTC) + ' UTC' : 'Review batch ' + e(clip.reviewBatchDate)}</small>` : ''}</figcaption></figure>`).join('');
   const media=gallery || video ? video+gallery : id==='W05' ? 'New tugger design; the earlier fixed-shelf demo no longer matches' : 'Screenshots in preparation';
   byId('profile').innerHTML=`<a class="back" href="index.html#catalogue">Task catalogue</a>
-    <div class="intro"><div><p class="eyebrow">${e(id)} &nbsp; / &nbsp; ${e(task.scene)}</p><h1>${e(task.title)}</h1><p class="tags">${e(task.dynamic)} &nbsp;·&nbsp; ${e(task.efficiency)}</p></div>
+    <div class="intro"><div><p class="eyebrow">${e(id)} &nbsp; / &nbsp; ${e(task.scene)}</p><h1>${e(task.title)}</h1><p class="tags">${e(task.process)} process &nbsp;·&nbsp; ${task.object==='Moving'?'The process carries the object':'Static object'}</p></div>
     <div><h2>Instruction</h2><p class="instruction">${e(p.instruction)}</p></div></div>
     <section><h2>Environment</h2><p>${e(p.environment)}</p><p>${e(robotLine(id))}</p></section>
-    <section><h2>Tests</h2><p>${e(p.success)}</p><p>Episode limits: ${e(p.limits.simulationSeconds)} simulated seconds per episode. Commands are unlimited. The wall-clock timeout is 4 hours.</p><ol class="steps">${p.steps.map(s=>`<li><strong>${s.points} points</strong><span>${s.timing?'<b class="timing">Timing milestone</b> ':''}${e(s.criterion)}</span></li>`).join('')}</ol></section>
+    <section><h2>Tests</h2><p>${e(p.success)}</p><p>Episode limits: ${e(p.limits.simulationSeconds)} simulated seconds per episode. Commands are unlimited. The wall-clock timeout is 4 hours.</p><ol class="steps">${p.steps.map(s=>`<li><strong>${s.diagnostic?'Diagnostic':s.points+'%'}</strong><span>${s.timing?'<b class="timing">Timed milestone</b> ':''}${s.diagnostic?'<i>Recorded, not scored: the instruction does not ask for it.</i> ':''}${e(s.criterion)}</span></li>`).join('')}</ol></section>
     <section><h2>Status</h2><p>${e(p.status)}</p>${p.pending ? `<p>${e(p.pending)}</p>` : ''}</section><section><h2>Media</h2><div class="gallery">${media}</div></section>`;
 }
 if (byId('profile')) profileView();
