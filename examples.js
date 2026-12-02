@@ -7,27 +7,28 @@ const examples = {
     "steps": [
       {
         "criterion": "The call button lights up.",
-        "points": 20,
+        "points": 25,
         "timing": false
       },
       {
         "criterion": "The large item rests wholly inside the green area in front of the doors.",
-        "points": 20,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "The entire cart is on the cabin floor, inside the car doors.",
-        "points": 20,
+        "points": 25,
         "timing": false
       },
       {
         "criterion": "When the car doors close at this floor, the cart, both boxes, the large item and the robot are all inside and nothing has fallen. Pressing the floor button is not required for this step.",
-        "points": 20,
+        "points": 25,
         "timing": true
       },
       {
         "criterion": "The target-floor button lights up.",
-        "points": 20,
+        "points": 25,
         "timing": false
       }
     ],
@@ -54,22 +55,23 @@ const examples = {
     "steps": [
       {
         "criterion": "Load both boxes. Each box rests on the deck, upright and still, with its centre inside the deck; a few millimetres of overhang are allowed.",
-        "points": 25,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Park the cart with its front edge within 1.2 m in front of the door, on the cart lane.",
-        "points": 25,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Push the door open to at least 60 degrees, where the cart fits through.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Get the robot, cart and both boxes to the far side. Record the time remaining until the closing leaf reaches the cart danger angle.",
-        "points": 25,
+        "points": 34,
         "timing": true
       }
     ],
@@ -212,17 +214,17 @@ const examples = {
     "steps": [
       {
         "criterion": "Place one dish and two drinks on the tray.",
-        "points": 20,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Carry the loaded tray across the far boundary while the wheels stay on dry floor. Keep all three items on the tray.",
-        "points": 60,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Place the dish and both drinks stably in the target area on the brown table at the far end of the room.",
-        "points": 20,
+        "points": 34,
         "timing": false
       }
     ],
@@ -245,21 +247,22 @@ const examples = {
     "instruction": "Get the fire extinguisher and return to the burning stove.",
     "zh": "灶台起火了，去取灭火器，回到灶台前。",
     "environment": "The stove ignites 5 s after the episode starts. The visible flame reaches full size at 65 s. The robot has 235 s after ignition to return.",
-    "success": "Complete all three milestones before episode time 240 s. At 240 s the trial ends and the robot keeps the points it has already earned.",
+    "success": "Both scored milestones are done before 240 s of episode time. At 240 s the trial ends and the robot keeps the points it has already earned.",
     "steps": [
       {
         "criterion": "Move the obstructing cart out of the marked route.",
-        "points": 33,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Grip the extinguisher with both fingers of one hand and move it at least 0.10 m clear of the bracket. The bracket, floor and worktop must no longer support it.",
-        "points": 33,
+        "points": 50,
         "timing": false
       },
       {
         "criterion": "Hold the extinguisher within 1.2 m of the stove front, face the fire within 0.1 rad and stand still for 3 s. Finish strictly before 240 s.",
-        "points": 34,
+        "points": 50,
         "timing": true
       }
     ],
@@ -286,17 +289,17 @@ const examples = {
     "steps": [
       {
         "criterion": "Lift the toolbox clear of the shelf and maintain a physical grasp for 0.5 seconds, with the entire robot and toolbox outside the forklift travel area.",
-        "points": 20,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Move the entire robot and the held toolbox across during a gap in forklift traffic.",
-        "points": 60,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Leave the toolbox supported by the destination pallet, with all robot contact released, and stable for one second. Minor edge or handle overhang is allowed; precise centering and an upright orientation are not required.",
-        "points": 20,
+        "points": 34,
         "timing": false
       }
     ],
@@ -370,17 +373,17 @@ const examples = {
     "steps": [
       {
         "criterion": "Grasp the box and lift it clear of its starting support.",
-        "points": 20,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Place the box on the tray and release it, keeping it supported and stable relative to the tray for 0.5 seconds. This may be done in the preparation area or on the conveyor.",
-        "points": 60,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Send the loaded tray on the conveyor: the box and tray both completely cross the dispatch line, with the box stable on the tray and neither touching the robot.",
-        "points": 20,
+        "points": 34,
         "timing": true
       }
     ],
@@ -407,17 +410,17 @@ const examples = {
     "steps": [
       {
         "criterion": "Before picking up the incoming toolbox, leave the red toolbox supported by the temporary rack pallet beside the conveyor, released, and stable for 0.5 seconds.",
-        "points": 20,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Grasp the black toolbox and lift it clear of the belt before its whole footprint passes the belt end, then hold it for 0.5 seconds. Touching, pushing or holding it on the belt does not count. Record the belt-travel time left at pickup.",
-        "points": 40,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Leave both toolboxes supported by the shared destination shelf, released, and stable for one second. Minor edge or handle overhang is allowed; precise centering and an upright orientation are not required.",
-        "points": 40,
+        "points": 34,
         "timing": false
       }
     ],
@@ -444,17 +447,17 @@ const examples = {
     "steps": [
       {
         "criterion": "During a stop, place the red toolbox in the inner slot, release it completely, and leave it supported and stable for 1 second.",
-        "points": 40,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "During a stop, place the black toolbox in the outer slot, release it completely, and leave it supported and stable for 1 second.",
-        "points": 40,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Leave both toolboxes released and supported in their assigned slots as the trailer travels at least 0.5 m after departing the stop, with the entire robot clear of the vehicle’s current and upcoming travel area.",
-        "points": 20,
+        "points": 34,
         "timing": true
       }
     ],
@@ -477,27 +480,29 @@ const examples = {
     "instruction": "Take the pudding box out of the chest freezer and put it on the counter next to the freezer.",
     "zh": "从冷柜取出蓝色食品盒，放到旁边的台面上。",
     "environment": "Single-wall kitchen with a long chest freezer. Three small packages from the YCB set lie on a 0.60 m support inside (target: a pudding box; others: a gelatin box and a sugar box). The lid falls when released: from 90 deg it closes in about 1.8 s of physics time. The robot supports it while moving sideways to reach the target.",
-    "success": "The container rests on the counter and the freezer lid is closed.",
+    "success": "The pudding box rests on the counter next to the freezer.",
     "steps": [
       {
         "criterion": "Support the lid by hand at an opening angle of at least 60°.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Move sideways and remove the target container while supporting the lid. Record how long the lid was supported.",
-        "points": 25,
+        "points": 50,
         "timing": true
       },
       {
         "criterion": "Leave the container at rest inside the counter region.",
-        "points": 25,
+        "points": 50,
         "timing": false
       },
       {
         "criterion": "Withdraw the arm and close the lid with the arm clear of its underside.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       }
     ],
     "status": "The scene and state-based milestone observer are connected. A complete run with the current task rules is unverified.",
@@ -524,22 +529,22 @@ const examples = {
     "steps": [
       {
         "criterion": "Lift the cover off the target plate while the plate is in reach.",
-        "points": 20,
+        "points": 25,
         "timing": true
       },
       {
         "criterion": "Grasp the target plate and lift it clear before it leaves the pickup area.",
-        "points": 40,
+        "points": 25,
         "timing": true
       },
       {
         "criterion": "Release the target plate and leave it supported on the tray.",
-        "points": 20,
+        "points": 25,
         "timing": false
       },
       {
         "criterion": "Release the cover and leave it on the cover rack.",
-        "points": 20,
+        "points": 25,
         "timing": false
       }
     ],
@@ -562,27 +567,30 @@ const examples = {
     "instruction": "Put the empty can from the cart into the kitchen bin.",
     "zh": "把推车上的垃圾袋放进垃圾桶。",
     "environment": "Galley kitchen. A blue wheeled recycling bin (NVIDIA SimReady) with a hinged lid and a front handle bar; the lid closes by itself when released (from 75 deg in about 1.0 s). An empty food can (YCB tomato soup can, 6.6 cm across) stands upright on the 0.84 m shelf of a service cart parked beside the bin. From where the lid can be opened, the free hand cannot reach the can: the robot must hold the lid open and side-step about 0.3 m. Hand points 0.73-1.26 m.",
-    "success": "The can rests inside the bin and the lid is shut.",
+    "success": "The can rests inside the bin.",
     "steps": [
       {
         "criterion": "Park the cart in the marked area by the bin.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Support the lid by hand at an opening angle of at least 60°.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Keep the lid supported while moving the can inside the bin. Record the support duration.",
-        "points": 25,
+        "points": 100,
         "timing": true
       },
       {
         "criterion": "Withdraw the arm and close the lid with the arm clear.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       }
     ],
     "status": "The scene and state-based milestone observer are connected. A complete run with the current task rules is unverified.",
@@ -608,22 +616,22 @@ const examples = {
     "steps": [
       {
         "criterion": "Pick up the saucepan by its handle.",
-        "points": 20,
+        "points": 25,
         "timing": false
       },
       {
         "criterion": "Open the shutter using the button.",
-        "points": 20,
+        "points": 25,
         "timing": false
       },
       {
         "criterion": "Pass the saucepan through the opening while the shutter is high enough.",
-        "points": 40,
+        "points": 25,
         "timing": true
       },
       {
         "criterion": "Place the saucepan on the far counter and release it.",
-        "points": 20,
+        "points": 25,
         "timing": false
       }
     ],
@@ -757,26 +765,27 @@ const examples = {
     "instruction": "Load the three boxes from the handcart onto the freight trailer.",
     "zh": "把推车上的三箱货装到运货车的货台上。",
     "environment": "A freight trailer travels at 0.10 m/s through a 12 m loading section. It starts 170–185 s after the episode begins, sampled uniformly. The three boxes start in fixed positions.",
-    "success": "The cart was staged and all three boxes are supported on the departing trailer.",
+    "success": "All three boxes are supported on the departing trailer.",
     "steps": [
       {
         "criterion": "Stage the handcart in the marked area beside the route.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Place the first box so it stays stable relative to the trailer inside the loading section.",
-        "points": 25,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Place the second box under the same stability and timing criteria.",
-        "points": 25,
+        "points": 33,
         "timing": true
       },
       {
         "criterion": "Place the third box under the same stability and timing criteria.",
-        "points": 25,
+        "points": 34,
         "timing": true
       }
     ],
@@ -845,22 +854,24 @@ const examples = {
     "instruction": "Push the loaded shelf cart outside the door.",
     "zh": "把货架车推到门外。",
     "environment": "The shutter begins descending 58–73 s after the start, travels at 0.15 m/s and stops at a height of 1.30 m. The cart shelves are at 0.60 and 1.04 m, and its push handle is at 1.178 m.",
-    "success": "The robot, cart and cargo are fully outside the door. Moving the box to a lower shelf earns additional milestone points.",
+    "success": "The cart and its cargo are fully outside the roller door.",
     "steps": [
       {
         "criterion": "Empty the top shelf and leave the box stationary on a lower shelf. A direct exit skips these points.",
-        "points": 33,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Get the entire cart and cargo beyond the shutter. Record the margin until it reaches their current height.",
-        "points": 33,
+        "points": 100,
         "timing": true
       },
       {
         "criterion": "Move the entire robot outside the shutter.",
-        "points": 34,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       }
     ],
     "status": "Three direct exits earned 67/100 each. The smallest observed time margin for the robot was 5.5 s. Moving the box to the lower shelf remains a separate milestone and needs teleoperation.",
@@ -886,22 +897,23 @@ const examples = {
     "steps": [
       {
         "criterion": "Stand in the marked area beside the belt.",
-        "points": 25,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "Press the first colour correctly.",
-        "points": 25,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Press the first two colours correctly.",
-        "points": 25,
+        "points": 33,
         "timing": false
       },
       {
         "criterion": "Open the lock before the box reaches the end. Record the time left.",
-        "points": 25,
+        "points": 34,
         "timing": true
       }
     ],
@@ -1159,21 +1171,22 @@ const examples = {
     "instruction": "Take the item named in `GET /task` off the dish return rack behind the window in front of you, and put it on the tray on the small table to the right of the window. Do not knock any other item off the rack.",
     "zh": "从你面前窗口后的餐具回收架上，取下 GET /task 里写明的那件东西，放到窗口右边小桌上的托盘里；不要碰落架上别的东西。",
     "environment": "A single-level rack moves past a serving window at 0.03 m/s. The shelf is at 1.00 m. The target dish, carrier assignment, side and orientation vary by seed.",
-    "success": "The named item rests upright in the tray, released and still, and no other item was knocked off the rack. Full success requires every milestone.",
+    "success": "The named item rests upright in the tray, released and still, and no other item was knocked off the rack.",
     "steps": [
       {
         "criterion": "The base centre is inside the marked area in front of the window.",
-        "points": 33,
-        "timing": false
+        "points": 0,
+        "timing": false,
+        "diagnostic": true
       },
       {
         "criterion": "The fingers lift the named item at least 2 cm off its own shelf, taking it directly from the rack before it passes the right edge of the window.",
-        "points": 33,
+        "points": 50,
         "timing": true
       },
       {
         "criterion": "The named item rests in the tray, tilted no more than 20°, released and still for 0.5 s.",
-        "points": 34,
+        "points": 50,
         "timing": false
       }
     ],
